@@ -11,9 +11,9 @@
 
 - `index.html` — 단일 페이지 (스타일·스크립트 포함)
 - `assets/profile.jpg` — 꿀템픽 프로필 이미지
-- `assets/s01.jpg` ~ `assets/s18.jpg` — 카드 썸네일 (300×300)
+- `assets/s01.jpg` ~ `assets/s38.jpg` — 카드 썸네일 (300×300)
 
-## 새 링크(04~18) 추가하기
+## 새 링크(39~) 추가하기
 
 `index.html` 안 `LINKS` 배열 끝에 항목을 하나 추가합니다.
 
