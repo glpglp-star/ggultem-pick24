@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>꿀템픽 | 살림·IT 꿀템 링크 모음</title>
-<meta name="description" content="꿀템픽 살림·IT 꿀템 링크 허브 — 번호나 키워드로 사기 전 기준을 확인하고 쿠팡에서 보세요.">
+<meta name="description" content="꿀템픽 살림·IT 꿀템 링크 허브 — 크리스마스 D-3 가성비 소품부터 살림·IT 꿀템까지, 번호나 키워드로 사기 전 기준을 확인하고 쿠팡에서 보세요.">
 <meta name="theme-color" content="#F7F6F2">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://glpglp-star.github.io/ggultem-pick24/">
@@ -187,6 +187,22 @@
 
   /* 상품 카드 리스트 (리틀리 스타일) */
   .list{display:flex;flex-direction:column;gap:12px}
+  .group-head{
+    margin:18px 2px 2px;
+    display:flex;flex-direction:column;gap:2px;
+  }
+  .group-head:first-child{margin-top:2px}
+  .group-head.festive{
+    margin-top:4px;
+    padding:14px 16px 13px;
+    background:linear-gradient(135deg,#FFF6F0 0%,#FBFDF7 100%);
+    border:1px solid #F2E2D8;
+    border-radius:16px;
+  }
+  .group-kicker{font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--blue)}
+  .group-head.festive .group-kicker{color:#C0392B}
+  .group-title{margin:0;font-size:17px;font-weight:900;letter-spacing:-.03em;line-height:1.35}
+  .group-sub{margin:0;font-size:12.5px;font-weight:500;color:var(--muted);letter-spacing:-.01em}
   .card{
     display:flex;gap:14px;
     padding:14px;
@@ -214,6 +230,8 @@
     font-size:11.5px;font-weight:800;letter-spacing:-.01em;
     padding:3px 8px;border-radius:6px;
   }
+  .kw-row{display:flex;flex-wrap:wrap;gap:4px}
+  .kw-season{background:#FDECEF;color:#BE2F3E}
   .card-title{
     margin:6px 0 0;
     font-size:15.5px;line-height:1.35;font-weight:800;
@@ -342,9 +360,10 @@
       </div>
       <div class="quick" role="group" aria-label="빠른 찾기">
         <span class="quick-label">빠른 찾기</span>
-        <button type="button" class="qbtn" data-q="1">1번</button>
-        <button type="button" class="qbtn" data-q="2">2번</button>
-        <button type="button" class="qbtn" data-q="3">3번</button>
+        <button type="button" class="qbtn" data-q="머리띠">머리띠</button>
+        <button type="button" class="qbtn" data-q="전구">전구</button>
+        <button type="button" class="qbtn" data-q="오너먼트">오너먼트</button>
+        <button type="button" class="qbtn" data-q="오르골">오르골</button>
         <button type="button" class="qbtn" data-q="엘보">엘보</button>
         <button type="button" class="qbtn" data-q="충전기">충전기</button>
         <button type="button" class="qbtn" data-q="선정리">선정리</button>
@@ -352,7 +371,7 @@
     </section>
 
     <div class="result-head">
-      <span id="result-info" aria-live="polite">전체 3개</span>
+      <span id="result-info" aria-live="polite">전체 7개</span>
     </div>
 
     <section id="list" class="list" aria-label="꿀템 링크 목록"></section>
@@ -360,12 +379,16 @@
     <section id="empty" class="empty" aria-live="polite">
       <div class="empty-emoji" aria-hidden="true">🔎</div>
       <p class="empty-title">검색 결과가 없어요</p>
-      <p class="empty-desc">번호(1~3)나 키워드(엘보·충전기·선정리)로<br>다시 검색해 보세요.</p>
+      <p class="empty-desc">번호(1~7)나 키워드(크리스마스·엘보·충전기 등)로<br>다시 검색해 보세요.</p>
       <button id="reset" class="btn-reset" type="button">전체 보기</button>
     </section>
 
     <noscript>
       <div class="ns-list">
+        <a href="https://link.coupang.com/a/jG0LXfIjca" target="_blank" rel="noopener sponsored">04. 크리스마스 산타모자·머리띠 — 낮은 가격순 · 홈파티 아기자기 소품 (쿠팡에서 보기 →)</a>
+        <a href="https://link.coupang.com/a/jG0Ngwj5C8" target="_blank" rel="noopener sponsored">05. 크리스마스 LED 와이어 전구 — 낮은 가격순 · 트리·창가 감성 조명 (쿠팡에서 보기 →)</a>
+        <a href="https://link.coupang.com/a/jG0O1CvasS" target="_blank" rel="noopener sponsored">06. 크리스마스 미니 트리 오너먼트 — 낮은 가격순 · 작은 공간 데스크·식탁 꾸미기 (쿠팡에서 보기 →)</a>
+        <a href="https://link.coupang.com/a/jG0QkgnxRc" target="_blank" rel="noopener sponsored">07. 크리스마스 오르골·노래 무드등 — 낮은 가격순 · 캐롤 음악 + 은은한 조명 소품 (쿠팡에서 보기 →)</a>
         <a href="https://link.coupang.com/a/jGZ9YmDeFw" target="_blank" rel="noopener sponsored">01. 양쪽 L자 C타입 케이블 100W — 침대·차량·책상 단선 줄이는 3가지 기준 (쿠팡에서 보기 →)</a>
         <a href="https://link.coupang.com/a/jG0d862QHQ" target="_blank" rel="noopener sponsored">02. GaN 65W·100W 멀티 충전기 — 포트별 단독·동시 출력 분배 기준 (쿠팡에서 보기 →)</a>
         <a href="https://link.coupang.com/a/jG0fe8Qxga" target="_blank" rel="noopener sponsored">03. 책상 선 정리 트레이·멀티탭 — 하부 트레이·멀티탭 허용 전력 3단계 (쿠팡에서 보기 →)</a>
@@ -394,12 +417,14 @@
 
 <script>
 /* =========================================================
-   LINKS — 새 꿀템(04~18)은 이 배열 끝에 항목 하나만 추가하면
+   LINKS — 새 꿀템(08~18)은 이 배열에 항목 하나만 추가하면
    카드·검색·빠른 찾기가 자동으로 반영됩니다.
-   - num: 2자리 번호 문자열("04")
+   - num: 2자리 번호 문자열("08")
    - keyword: 대표 키워드 (검색 + 배지)
    - title: 상품명
    - desc: 한 줄 기준
+   - group: "christmas"(상단 시즌 추천 섹션) | "steady"(살림·IT 꿀템)
+   - aliases: 추가 검색어 (선택)
    - thumb: assets/sNN.jpg (300×300 정사각형)
    - url: 쿠팡 파트너스 확정 단축 링크 (임의 생성·변경 금지)
    ※ 가격·할인율은 넣지 않습니다. "실시간 가격 확인 →" 표기 유지.
@@ -410,6 +435,8 @@ const LINKS = [
     keyword: "엘보",
     title: "양쪽 L자 C타입 케이블 100W",
     desc: "침대·차량·책상 단선 줄이는 3가지 기준",
+    group: "steady",
+    aliases: ["케이블", "C타입", "100W"],
     thumb: "assets/s01.jpg",
     alt: "양쪽 L자 C타입 케이블 100W 썸네일",
     url: "https://link.coupang.com/a/jGZ9YmDeFw"
@@ -419,6 +446,8 @@ const LINKS = [
     keyword: "충전기",
     title: "GaN 65W·100W 멀티 충전기",
     desc: "포트별 단독·동시 출력 분배 기준",
+    group: "steady",
+    aliases: ["GaN", "65W", "100W", "멀티충전기"],
     thumb: "assets/s02.jpg",
     alt: "GaN 65W·100W 멀티 충전기 썸네일",
     url: "https://link.coupang.com/a/jG0d862QHQ"
@@ -428,10 +457,62 @@ const LINKS = [
     keyword: "선정리",
     title: "책상 선 정리 트레이·멀티탭",
     desc: "하부 트레이·멀티탭 허용 전력 3단계",
+    group: "steady",
+    aliases: ["멀티탭", "트레이", "케이블정리"],
     thumb: "assets/s03.jpg",
     alt: "책상 선 정리 트레이·멀티탭 썸네일",
     url: "https://link.coupang.com/a/jG0fe8Qxga"
+  },
+  {
+    num: "04",
+    keyword: "머리띠",
+    title: "크리스마스 산타모자·머리띠",
+    desc: "낮은 가격순 · 홈파티 아기자기 소품",
+    group: "christmas",
+    aliases: ["크리스마스", "산타", "산타모자", "홈파티", "파티", "헤드밴드", "가성비"],
+    thumb: "assets/s04.jpg",
+    alt: "크리스마스 산타모자·머리띠 썸네일",
+    url: "https://link.coupang.com/a/jG0LXfIjca"
+  },
+  {
+    num: "05",
+    keyword: "전구",
+    title: "크리스마스 LED 와이어 전구",
+    desc: "낮은 가격순 · 트리·창가 감성 조명",
+    group: "christmas",
+    aliases: ["크리스마스", "트리", "조명", "와이어", "LED", "창가", "가성비"],
+    thumb: "assets/s05.jpg",
+    alt: "크리스마스 LED 와이어 전구 썸네일",
+    url: "https://link.coupang.com/a/jG0Ngwj5C8"
+  },
+  {
+    num: "06",
+    keyword: "오너먼트",
+    title: "크리스마스 미니 트리 오너먼트",
+    desc: "낮은 가격순 · 작은 공간 데스크·식탁 꾸미기",
+    group: "christmas",
+    aliases: ["크리스마스", "트리", "미니트리", "데스크", "식탁", "장식", "가성비"],
+    thumb: "assets/s06.jpg",
+    alt: "크리스마스 미니 트리 오너먼트 썸네일",
+    url: "https://link.coupang.com/a/jG0O1CvasS"
+  },
+  {
+    num: "07",
+    keyword: "오르골",
+    title: "크리스마스 오르골·노래 무드등",
+    desc: "낮은 가격순 · 캐롤 음악 + 은은한 조명 소품",
+    group: "christmas",
+    aliases: ["크리스마스", "캐롤", "음악", "무드등", "조명", "노래", "가성비"],
+    thumb: "assets/s07.jpg",
+    alt: "크리스마스 오르골·노래 무드등 썸네일",
+    url: "https://link.coupang.com/a/jG0QkgnxRc"
   }
+];
+
+/* 상단 추천 섹션 순서 — christmas가 먼저, steady가 아래 */
+const GROUPS = [
+  { id: "christmas", kicker: "🎄 SEASON PICK · D-3", label: "크리스마스 D-3 가성비", sub: "낮은 가격순 · 홈파티·트리 소품 4종", festive: true },
+  { id: "steady", kicker: "STEADY PICK", label: "살림·IT 꿀템", sub: "사기 전에 보는 3가지 기준", festive: false }
 ];
 
 (function () {
@@ -458,7 +539,10 @@ const LINKS = [
       '<a class="card" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener sponsored">' +
         '<div class="thumb"><img src="' + escapeHtml(item.thumb) + '" alt="' + escapeHtml(item.alt || item.title) + '" width="300" height="300" loading="lazy"></div>' +
         '<div class="card-body">' +
-          '<span class="kw">#' + escapeHtml(item.keyword) + '</span>' +
+          '<div class="kw-row">' +
+            (item.group === "christmas" ? '<span class="kw kw-season">🎄 크리스마스 D-3</span>' : '') +
+            '<span class="kw">#' + escapeHtml(item.keyword) + '</span>' +
+          '</div>' +
           '<h2 class="card-title">' + escapeHtml(item.num) + '. ' + escapeHtml(item.title) + '</h2>' +
           '<p class="card-desc">' + escapeHtml(item.desc) + '</p>' +
           '<div class="card-foot">' +
@@ -470,13 +554,34 @@ const LINKS = [
     );
   }
 
-  // 번호(num)·키워드·제목·설명을 즉시 필터링 (여러 단어는 AND)
+  function groupHeadHTML(g) {
+    return (
+      '<div class="group-head' + (g.festive ? ' festive' : '') + '">' +
+        '<span class="group-kicker">' + escapeHtml(g.kicker) + '</span>' +
+        '<h2 class="group-title">' + escapeHtml(g.label) + '</h2>' +
+        '<p class="group-sub">' + escapeHtml(g.sub) + '</p>' +
+      '</div>'
+    );
+  }
+
+  // 검색어가 없을 때: 크리스마스 D-3 추천 섹션 → 살림·IT 꿀템 순으로 그룹 표시
+  function sectionedHTML(items) {
+    let html = "";
+    GROUPS.forEach(function (g) {
+      const groupItems = items.filter(function (it) { return (it.group || "steady") === g.id; });
+      if (!groupItems.length) return;
+      html += groupHeadHTML(g) + groupItems.map(cardHTML).join("");
+    });
+    return html;
+  }
+
+  // 번호(num)·키워드·제목·설명·별칭을 즉시 필터링 (여러 단어는 AND)
   function findMatches(raw) {
     const q = String(raw || "").trim();
     if (!q) return LINKS.slice();
     const terms = q.split(/\s+/).filter(Boolean);
     return LINKS.filter(function (item) {
-      const hay = normalize([item.num, item.keyword, item.title, item.desc].join(" "));
+      const hay = normalize([item.num, item.keyword, item.title, item.desc].concat(item.aliases || []).join(" "));
       return terms.every(function (term) {
         const compact = term.toLowerCase().replace(/\./g, "").replace(/(번|호)$/, "");
         if (/^\d+$/.test(compact)) {
@@ -493,7 +598,7 @@ const LINKS = [
     const hasQuery = q.length > 0;
     const hasResults = results.length > 0;
 
-    listEl.innerHTML = results.map(cardHTML).join("");
+    listEl.innerHTML = hasQuery ? results.map(cardHTML).join("") : sectionedHTML(results);
     listEl.hidden = !hasResults;
     emptyEl.classList.toggle("show", hasQuery && !hasResults);
     infoEl.textContent = hasQuery
