@@ -152,12 +152,9 @@
   .quick{
     display:flex;align-items:center;gap:6px;
     margin-top:8px;
-    overflow-x:auto;
-    scrollbar-width:none;
-    -webkit-overflow-scrolling:touch;
+    flex-wrap:wrap;
     padding-bottom:2px;
   }
-  .quick::-webkit-scrollbar{display:none}
   .quick-label{
     flex:none;font-size:11px;font-weight:700;color:var(--muted);
     letter-spacing:-.01em;margin-right:2px;
