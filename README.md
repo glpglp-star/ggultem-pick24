@@ -29,7 +29,14 @@
 }
 ```
 
-`assets/s04.jpg`(300×300 정사각형)를 넣고 `main` 브랜치에 커밋·푸시하면 GitHub Pages에 자동 반영됩니다.
+`assets/s04.jpg`(300×300 정사각형)를 넣고 `main` 브랜치에 커밋한 뒤 **`gh-pages` 브랜치에도 함께 푸시**하면 GitHub Pages에 자동 반영됩니다.
+
+```bash
+git push origin main
+git push origin main:gh-pages   # GitHub Pages 게시 브랜치
+```
+
+> GitHub Pages 게시 소스는 `gh-pages` 브랜치(`/`)이며, `main`과 항상 같은 커밋으로 맞춰 둡니다.
 가격·할인율은 넣지 않고 `실시간 가격 확인 →` 표기를 유지합니다.
 
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
