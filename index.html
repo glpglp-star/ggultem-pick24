@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>꿀템픽 | 살림·IT 꿀템 링크 모음</title>
+<meta name="description" content="꿀템픽 살림·IT 꿀템 링크 허브 — 번호나 키워드로 사기 전 기준을 확인하고 쿠팡에서 보세요.">
+<meta name="theme-color" content="#F7F6F2">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://glpglp-star.github.io/ggultem-pick24/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="꿀템픽 | 살림·IT 꿀템">
+<meta property="og:description" content="번호나 키워드로 바로 찾는 살림·IT 꿀템 링크 모음">
+<meta property="og:url" content="https://glpglp-star.github.io/ggultem-pick24/">
+<meta property="og:image" content="https://glpglp-star.github.io/ggultem-pick24/assets/profile.jpg">
+<link rel="icon" href="assets/profile.jpg">
+<link rel="apple-touch-icon" href="assets/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F7F6F2;
+    --card:#FFFFFF;
+    --ink:#14161A;
+    --sub:#5B6068;
+    --muted:#8A8F98;
+    --line:#E9E5DC;
+    --blue:#2563EB;
+    --blue-dark:#1D4FD7;
+    --blue-soft:#EFF4FF;
+    --blue-line:#C9D8FB;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Segoe UI',sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  button{font-family:inherit}
+
+  /* 상단 공정위 대가성 고지 (슬림 배너) */
+  .disclosure-top{
+    background:var(--blue);
+    color:#fff;
+    font-size:11.5px;
+    font-weight:500;
+    line-height:1.45;
+    letter-spacing:-.01em;
+    text-align:center;
+    padding:8px 16px;
+    padding-top:calc(8px + env(safe-area-inset-top));
+  }
+
+  .app{max-width:520px;margin:0 auto;padding:0 16px 32px}
+
+  /* 프로필 히어로 */
+  .hero{padding:26px 0 6px;text-align:center}
+  .avatar{
+    width:88px;height:88px;border-radius:50%;
+    object-fit:cover;display:inline-block;
+    background:#fff;
+    border:3px solid #fff;
+    box-shadow:0 6px 20px rgba(25,35,65,.12),0 0 0 1px rgba(20,22,26,.05);
+  }
+  .brand-title{
+    margin:12px 0 0;
+    font-size:21px;
+    font-weight:900;
+    letter-spacing:-.035em;
+    line-height:1.3;
+  }
+  .brand-title .pipe{color:#C7C2B5;font-weight:500;margin:0 2px}
+  .tagline{
+    margin:6px 0 0;
+    font-size:14px;
+    font-weight:500;
+    color:var(--sub);
+    letter-spacing:-.01em;
+  }
+  .chips{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:8px;
+    margin-top:14px;
+  }
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:8px 13px;
+    border-radius:999px;
+    background:#fff;
+    border:1px solid var(--line);
+    text-decoration:none;
+    font-size:12.5px;font-weight:700;
+    color:var(--ink);
+    box-shadow:0 1px 2px rgba(20,22,26,.04);
+    transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+  }
+  .chip svg{width:15px;height:15px;fill:currentColor;flex:none}
+  .chip .handle{font-weight:500;color:#6B6F76}
+  .chip:hover{border-color:var(--blue-line);box-shadow:0 4px 12px rgba(37,99,235,.12)}
+  .chip:active{transform:scale(.98)}
+  .chip:focus-visible{outline:3px solid rgba(37,99,235,.4);outline-offset:2px}
+
+  /* 검색 (스크롤 시 상단 고정) */
+  .search-sticky{
+    position:sticky;top:0;z-index:30;
+    padding:12px 0 6px;
+    background:rgba(247,246,242,.94);
+    -webkit-backdrop-filter:blur(10px);
+    backdrop-filter:blur(10px);
+  }
+  .search-box{
+    display:flex;align-items:center;gap:8px;
+    height:50px;
+    padding:0 10px 0 14px;
+    background:#fff;
+    border:1.5px solid var(--line);
+    border-radius:16px;
+    box-shadow:0 2px 10px rgba(20,25,45,.04);
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .search-box:focus-within{
+    border-color:var(--blue);
+    box-shadow:0 0 0 4px rgba(37,99,235,.12);
+  }
+  .search-icon{width:19px;height:19px;flex:none;color:var(--muted)}
+  #search{
+    flex:1;min-width:0;height:100%;
+    border:0;outline:0;background:transparent;
+    font-family:inherit;font-size:16px;font-weight:500;
+    color:var(--ink);letter-spacing:-.01em;
+    padding:0;
+  }
+  #search::placeholder{font-size:13px;font-weight:400;color:#9AA0A8;letter-spacing:-.02em}
+  #search::-webkit-search-cancel-button,#search::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+  .clear-btn{
+    flex:none;width:26px;height:26px;border-radius:50%;
+    border:0;background:#EFEEE9;color:#6B6F76;
+    font-size:17px;line-height:1;cursor:pointer;
+    display:inline-flex;align-items:center;justify-content:center;
+    padding:0;
+  }
+  .clear-btn:hover{background:#E4E2DB}
+  .clear-btn[hidden]{display:none}
+
+  .quick{
+    display:flex;align-items:center;gap:6px;
+    margin-top:8px;
+    overflow-x:auto;
+    scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+    padding-bottom:2px;
+  }
+  .quick::-webkit-scrollbar{display:none}
+  .quick-label{
+    flex:none;font-size:11px;font-weight:700;color:var(--muted);
+    letter-spacing:-.01em;margin-right:2px;
+  }
+  .qbtn{
+    flex:none;
+    padding:6px 11px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:#fff;
+    font-size:12px;font-weight:700;color:#44474D;
+    letter-spacing:-.01em;
+    cursor:pointer;
+    white-space:nowrap;
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .qbtn:hover{border-color:var(--blue-line)}
+  .qbtn.active{background:var(--blue-soft);border-color:var(--blue-line);color:var(--blue)}
+  .qbtn:focus-visible{outline:3px solid rgba(37,99,235,.4);outline-offset:1px}
+
+  .result-head{
+    display:flex;align-items:center;justify-content:space-between;
+    margin:12px 2px 8px;
+    font-size:12.5px;font-weight:600;color:var(--muted);
+    letter-spacing:-.01em;
+  }
+
+  /* 상품 카드 리스트 (리틀리 스타일) */
+  .list{display:flex;flex-direction:column;gap:12px}
+  .card{
+    display:flex;gap:14px;
+    padding:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:18px;
+    text-decoration:none;
+    box-shadow:0 2px 10px rgba(25,30,50,.04);
+    transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+  }
+  .card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(25,30,50,.09);border-color:#D4DDF2}
+  .card:active{transform:scale(.995)}
+  .card:focus-visible{outline:3px solid rgba(37,99,235,.45);outline-offset:2px}
+  .thumb{
+    flex:0 0 88px;width:88px;height:88px;
+    border-radius:14px;overflow:hidden;
+    background:#EFEDE7;
+  }
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .card-body{flex:1;min-width:0;display:flex;flex-direction:column}
+  .kw{
+    align-self:flex-start;
+    display:inline-flex;align-items:center;
+    background:var(--blue-soft);color:var(--blue);
+    font-size:11.5px;font-weight:800;letter-spacing:-.01em;
+    padding:3px 8px;border-radius:6px;
+  }
+  .card-title{
+    margin:6px 0 0;
+    font-size:15.5px;line-height:1.35;font-weight:800;
+    letter-spacing:-.025em;
+    color:var(--ink);
+  }
+  .card-desc{
+    margin:4px 0 0;
+    font-size:13px;line-height:1.45;
+    color:var(--sub);letter-spacing:-.01em;
+  }
+  .card-foot{
+    margin-top:10px;
+    display:flex;align-items:center;justify-content:space-between;
+    flex-wrap:wrap;gap:6px 8px;
+  }
+  .price-note{
+    font-size:11.5px;font-weight:600;color:var(--muted);
+    letter-spacing:-.01em;white-space:nowrap;
+  }
+  .cta{
+    display:inline-flex;align-items:center;
+    background:var(--blue);color:#fff;
+    font-size:12.5px;font-weight:800;letter-spacing:-.01em;
+    padding:7px 11px;border-radius:999px;
+    white-space:nowrap;
+    transition:background .15s ease;
+  }
+  .card:hover .cta{background:var(--blue-dark)}
+
+  /* 검색 결과 없음 */
+  .empty{
+    display:none;
+    text-align:center;
+    padding:44px 18px 38px;
+    background:#fff;
+    border:1.5px dashed #DDD8CC;
+    border-radius:18px;
+  }
+  .empty.show{display:block}
+  .empty-emoji{font-size:34px;line-height:1}
+  .empty-title{margin:10px 0 4px;font-size:16px;font-weight:800;letter-spacing:-.02em}
+  .empty-desc{margin:0 0 18px;font-size:13px;color:var(--sub);letter-spacing:-.01em}
+  .btn-reset{
+    border:1px solid var(--blue-line);
+    background:var(--blue-soft);
+    color:var(--blue);
+    font-size:13.5px;font-weight:800;letter-spacing:-.01em;
+    padding:10px 20px;border-radius:999px;
+    cursor:pointer;
+  }
+  .btn-reset:hover{background:#E3EDFF}
+  .btn-reset:focus-visible{outline:3px solid rgba(37,99,235,.4);outline-offset:2px}
+
+  noscript .ns-list{display:flex;flex-direction:column;gap:10px;margin:12px 0 0}
+  noscript .ns-list a{display:block;padding:14px;background:#fff;border:1px solid var(--line);border-radius:14px;text-decoration:none;font-weight:700}
+
+  /* 푸터 */
+  footer{
+    margin-top:26px;
+    padding:22px 18px calc(22px + env(safe-area-inset-bottom));
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:20px;
+    text-align:center;
+  }
+  .footer-brand{font-size:15px;font-weight:900;letter-spacing:-.03em}
+  .footer-brand .pipe{color:#C7C2B5;font-weight:500;margin:0 2px}
+  .footer-sub{margin:4px 0 0;font-size:12px;color:var(--muted);letter-spacing:-.01em}
+  .disclosure-bottom{
+    margin:16px 0 0;
+    padding:10px 12px;
+    background:#F4F3EE;
+    border-radius:12px;
+    font-size:11.5px;line-height:1.5;font-weight:500;
+    color:#6B6F76;letter-spacing:-.01em;
+  }
+  .copyright{margin:12px 0 0;font-size:11.5px;color:#9AA0A8;letter-spacing:-.01em}
+
+  @media (min-width:480px){
+    .hero{padding-top:34px}
+    .avatar{width:96px;height:96px}
+    .brand-title{font-size:23px}
+    .thumb{flex-basis:96px;width:96px;height:96px}
+    .card-title{font-size:16.5px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- 공정위 대가성 고지 (상단) -->
+<div class="disclosure-top" role="note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+<div class="app">
+
+  <header class="hero">
+    <img class="avatar" src="assets/profile.jpg" alt="꿀템픽 프로필" width="200" height="200">
+    <h1 class="brand-title">꿀템픽 <span class="pipe">|</span> 살림·IT 꿀템</h1>
+    <p class="tagline">번호나 키워드로 바로 찾으세요 👇</p>
+    <nav class="chips" aria-label="채널 바로가기">
+      <a class="chip" href="https://www.instagram.com/ggultem.pick24" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+        Instagram <span class="handle">@ggultem.pick24</span>
+      </a>
+      <a class="chip" href="https://www.threads.com/@ggultem.pick24" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+        Threads <span class="handle">@ggultem.pick24</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="search-sticky" aria-label="검색">
+      <div class="search-box" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.6-3.6"></path>
+        </svg>
+        <input id="search" type="search" inputmode="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+               placeholder="검색창에 번호나 키워드를 입력하세요 (예: 1, 엘보, 충전기)"
+               aria-label="번호나 키워드로 검색">
+        <button id="clear" class="clear-btn" type="button" aria-label="검색어 지우기" hidden>×</button>
+      </div>
+      <div class="quick" role="group" aria-label="빠른 찾기">
+        <span class="quick-label">빠른 찾기</span>
+        <button type="button" class="qbtn" data-q="1">1번</button>
+        <button type="button" class="qbtn" data-q="2">2번</button>
+        <button type="button" class="qbtn" data-q="3">3번</button>
+        <button type="button" class="qbtn" data-q="엘보">엘보</button>
+        <button type="button" class="qbtn" data-q="충전기">충전기</button>
+        <button type="button" class="qbtn" data-q="선정리">선정리</button>
+      </div>
+    </section>
+
+    <div class="result-head">
+      <span id="result-info" aria-live="polite">전체 3개</span>
+    </div>
+
+    <section id="list" class="list" aria-label="꿀템 링크 목록"></section>
+
+    <section id="empty" class="empty" aria-live="polite">
+      <div class="empty-emoji" aria-hidden="true">🔎</div>
+      <p class="empty-title">검색 결과가 없어요</p>
+      <p class="empty-desc">번호(1~3)나 키워드(엘보·충전기·선정리)로<br>다시 검색해 보세요.</p>
+      <button id="reset" class="btn-reset" type="button">전체 보기</button>
+    </section>
+
+    <noscript>
+      <div class="ns-list">
+        <a href="https://link.coupang.com/a/jGZ9YmDeFw" target="_blank" rel="noopener sponsored">01. 양쪽 L자 C타입 케이블 100W — 침대·차량·책상 단선 줄이는 3가지 기준 (쿠팡에서 보기 →)</a>
+        <a href="https://link.coupang.com/a/jG0d862QHQ" target="_blank" rel="noopener sponsored">02. GaN 65W·100W 멀티 충전기 — 포트별 단독·동시 출력 분배 기준 (쿠팡에서 보기 →)</a>
+        <a href="https://link.coupang.com/a/jG0fe8Qxga" target="_blank" rel="noopener sponsored">03. 책상 선 정리 트레이·멀티탭 — 하부 트레이·멀티탭 허용 전력 3단계 (쿠팡에서 보기 →)</a>
+      </div>
+    </noscript>
+  </main>
+
+  <footer>
+    <div class="footer-brand">꿀템픽 <span class="pipe">|</span> 살림·IT 꿀템</div>
+    <p class="footer-sub">사기 전에 보는 3가지 기준 · 스펙표 핵심만 비교</p>
+    <nav class="chips" aria-label="SNS 바로가기">
+      <a class="chip" href="https://www.instagram.com/ggultem.pick24" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+        Instagram <span class="handle">@ggultem.pick24</span>
+      </a>
+      <a class="chip" href="https://www.threads.com/@ggultem.pick24" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+        Threads <span class="handle">@ggultem.pick24</span>
+      </a>
+    </nav>
+    <p class="disclosure-bottom">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="copyright">© 2026 꿀템픽 · ggultem.pick24</p>
+  </footer>
+
+</div>
+
+<script>
+/* =========================================================
+   LINKS — 새 꿀템(04~18)은 이 배열 끝에 항목 하나만 추가하면
+   카드·검색·빠른 찾기가 자동으로 반영됩니다.
+   - num: 2자리 번호 문자열("04")
+   - keyword: 대표 키워드 (검색 + 배지)
+   - title: 상품명
+   - desc: 한 줄 기준
+   - thumb: assets/sNN.jpg (300×300 정사각형)
+   - url: 쿠팡 파트너스 확정 단축 링크 (임의 생성·변경 금지)
+   ※ 가격·할인율은 넣지 않습니다. "실시간 가격 확인 →" 표기 유지.
+   ========================================================= */
+const LINKS = [
+  {
+    num: "01",
+    keyword: "엘보",
+    title: "양쪽 L자 C타입 케이블 100W",
+    desc: "침대·차량·책상 단선 줄이는 3가지 기준",
+    thumb: "assets/s01.jpg",
+    alt: "양쪽 L자 C타입 케이블 100W 썸네일",
+    url: "https://link.coupang.com/a/jGZ9YmDeFw"
+  },
+  {
+    num: "02",
+    keyword: "충전기",
+    title: "GaN 65W·100W 멀티 충전기",
+    desc: "포트별 단독·동시 출력 분배 기준",
+    thumb: "assets/s02.jpg",
+    alt: "GaN 65W·100W 멀티 충전기 썸네일",
+    url: "https://link.coupang.com/a/jG0d862QHQ"
+  },
+  {
+    num: "03",
+    keyword: "선정리",
+    title: "책상 선 정리 트레이·멀티탭",
+    desc: "하부 트레이·멀티탭 허용 전력 3단계",
+    thumb: "assets/s03.jpg",
+    alt: "책상 선 정리 트레이·멀티탭 썸네일",
+    url: "https://link.coupang.com/a/jG0fe8Qxga"
+  }
+];
+
+(function () {
+  const listEl = document.getElementById("list");
+  const emptyEl = document.getElementById("empty");
+  const infoEl = document.getElementById("result-info");
+  const inputEl = document.getElementById("search");
+  const clearEl = document.getElementById("clear");
+  const resetEl = document.getElementById("reset");
+  const qbtns = Array.prototype.slice.call(document.querySelectorAll(".qbtn"));
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function normalize(s) {
+    return String(s || "").toLowerCase().replace(/\s+/g, "");
+  }
+
+  function cardHTML(item) {
+    return (
+      '<a class="card" href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener sponsored">' +
+        '<div class="thumb"><img src="' + escapeHtml(item.thumb) + '" alt="' + escapeHtml(item.alt || item.title) + '" width="300" height="300" loading="lazy"></div>' +
+        '<div class="card-body">' +
+          '<span class="kw">#' + escapeHtml(item.keyword) + '</span>' +
+          '<h2 class="card-title">' + escapeHtml(item.num) + '. ' + escapeHtml(item.title) + '</h2>' +
+          '<p class="card-desc">' + escapeHtml(item.desc) + '</p>' +
+          '<div class="card-foot">' +
+            '<span class="price-note">실시간 가격 확인 →</span>' +
+            '<span class="cta">쿠팡에서 보기 →</span>' +
+          '</div>' +
+        '</div>' +
+      '</a>'
+    );
+  }
+
+  // 번호(num)·키워드·제목·설명을 즉시 필터링 (여러 단어는 AND)
+  function findMatches(raw) {
+    const q = String(raw || "").trim();
+    if (!q) return LINKS.slice();
+    const terms = q.split(/\s+/).filter(Boolean);
+    return LINKS.filter(function (item) {
+      const hay = normalize([item.num, item.keyword, item.title, item.desc].join(" "));
+      return terms.every(function (term) {
+        const compact = term.toLowerCase().replace(/\./g, "").replace(/(번|호)$/, "");
+        if (/^\d+$/.test(compact)) {
+          return parseInt(item.num, 10) === parseInt(compact, 10);
+        }
+        return hay.indexOf(normalize(term)) !== -1;
+      });
+    });
+  }
+
+  function applyFilter() {
+    const q = inputEl.value.trim();
+    const results = findMatches(q);
+    const hasQuery = q.length > 0;
+    const hasResults = results.length > 0;
+
+    listEl.innerHTML = results.map(cardHTML).join("");
+    listEl.hidden = !hasResults;
+    emptyEl.classList.toggle("show", hasQuery && !hasResults);
+    infoEl.textContent = hasQuery
+      ? "'" + q + "' 검색 결과 " + results.length + "개"
+      : "전체 " + LINKS.length + "개";
+    clearEl.hidden = !hasQuery;
+    qbtns.forEach(function (btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-q") === q);
+    });
+  }
+
+  function clearSearch(refocus) {
+    inputEl.value = "";
+    applyFilter();
+    if (refocus) inputEl.focus();
+  }
+
+  inputEl.addEventListener("input", applyFilter);
+  inputEl.addEventListener("search", applyFilter);
+  inputEl.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") clearSearch(true);
+  });
+  clearEl.addEventListener("click", function () { clearSearch(true); });
+  resetEl.addEventListener("click", function () { clearSearch(true); });
+  qbtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const q = btn.getAttribute("data-q");
+      if (inputEl.value.trim() === q) {
+        clearSearch(false);
+      } else {
+        inputEl.value = q;
+        applyFilter();
+      }
+    });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
